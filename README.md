@@ -43,7 +43,7 @@ localStorage.removeItem('dsh-snowfall:flags')
 
 这是一个本地 DSH bundle，不是 npm 包。
 
-1. 把本仓库放到本地任意目录，例如 `D:\DSH project\70-工具与补丁\dsh-snowfall`；
+1. 把本仓库放到本地任意目录，例如 `<你的目录>/dsh-snowfall`；
 2. 在 DSH 里装进当前 profile：
 
 ```bash
@@ -112,4 +112,3 @@ plugin_manager remove_bundle target="@local/dsh-snowfall"
 ## 仓库
 
 - GitHub：<https://github.com/Happyfarmer2026/dsh-snow>
-- 本地：`D:\DSH project\70-工具与补丁\dsh-snowfall`
