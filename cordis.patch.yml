@@ -1,0 +1,3 @@
+- insert:
+    - id: snowfall
+      name: '@local/dsh-snowfall'

@@ -1,0 +1,29 @@
+{
+  "name": "@local/dsh-snowfall",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "全窗口轻量飘雪层：60 个粒子、30fps 封顶、切后台自动暂停，设置里可开关。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
